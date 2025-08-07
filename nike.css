@@ -1,0 +1,116 @@
+*{
+    box-sizing: border-box;
+   
+}
+header{
+    text-align: center;
+    font-size: 20px;
+    background-color: white;
+    padding: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+nav{
+    text-align: center;
+    /* word-spacing: 20px; */
+    
+    
+}
+a{
+    color: black;
+    
+    padding: 5px;
+    
+    text-decoration: none;
+    
+}
+.nikelogo{
+    width: 50px;
+}
+
+
+a:hover{
+  
+    text-decoration: underline;
+}
+.clm{
+    /* float: left;
+    width: 33%;
+   
+    
+    padding: 2px; */
+}
+
+
+.container{
+    /* display: flex;
+    gap: 20px; */
+    display: flex;
+    
+    
+}
+.container_1{
+    display: flex;
+}
+
+
+.shoename{
+    padding: 2px;
+    text-decoration: none;
+
+}
+.shoename:hover{
+    color: black;
+}
+.mrp{
+    position: relative;
+    bottom: 60px;
+    
+}
+.classi{
+    color: grey;
+  
+}
+
+    
+ 
+
+.tag-1{
+    position: relative;
+    bottom: 25px;
+
+}
+.tag-2{
+    /* position: relative;
+    left: 100px;
+    top: 20px; */
+ 
+}
+.nav2{
+    text-align: right;
+ }
+   
+.nav1{
+    font-size: 20px;
+    font-weight: bold;
+
+}
+.nav2 a:hover{
+    color: grey;
+    text-decoration: none;
+    
+
+    
+}
+.item{
+    margin: 0px;
+    padding: 0px;
+}
+p{
+    color: grey;
+    padding-top: 1px;
+    position: relative;
+    bottom: 50px;
+}
+h4{
+    padding-bottom: 2px;
+}
